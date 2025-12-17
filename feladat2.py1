@@ -1,0 +1,17 @@
+def main():
+    nevek = []
+    print("Kérem, adjon meg keresztneveket!")
+    print("Ha befejezte, nyomjon ENTER-t üres név megadásával.")
+    while True:
+        nev = input("Kérem a nevet: ").strip()
+        if nev == "":
+            break
+        nevek.append(nev)
+    print("\nA megadott nevek:")
+    if nevek:  
+        for nev in nevek:
+            print(nev)
+    else:
+        print("Nem adott meg egyetlen nevet sem.")
+if __name__ == "__main__":
+    main()

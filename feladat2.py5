@@ -1,0 +1,20 @@
+import random
+def main():
+    negy_osztok = []
+    print("10 véletlenszám generálása [0;50] intervallumban")
+    print("Csak a 4-gyel osztható számokat tárolom.")
+    for i in range(10):
+        szam = random.randint(0, 50)
+        if szam % 4 == 0:
+            negy_osztok.append(szam)
+    print("\nA 4-gyel osztható számok listája:")
+    if negy_osztok:
+        negy_osztok.sort()
+        for szam in negy_osztok:
+            print(f"- {szam}")
+    else:
+        print("Nincs 4-gyel osztható szám.")
+    
+    print(f"\nA lista {len(negy_osztok)} elemből áll.")
+if __name__ == "__main__":
+    main()

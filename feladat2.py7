@@ -1,0 +1,13 @@
+def main():
+    szavak = ["alma", "Traktor", "tej", "kenyér", "Táska", "ceruza", "toll", "asztal", "szék", "telefon"]
+    print("'t' vagy 'T' betűvel kezdődő szavak:")
+    print("-" * 30)
+    talalatok = [szo for szo in szavak if szo.startswith('t') or szo.startswith('T')]
+    if talalatok:
+        for szo in talalatok:
+            print(szo)
+    else:
+        print("Nincs ilyen szó.")
+    print(f"\nÖsszesen: {len(talalatok)} db")
+if __name__ == "__main__":
+    main()

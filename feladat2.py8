@@ -1,0 +1,8 @@
+def main():
+    szavak = ["alma", "Traktor", "tej", "kenyér", "Táska", "ceruza", "toll", "asztal", "szék", "telefon"]
+    t_lista = [s for s in szavak if s[0] in 'tT']
+    print("'t' vagy 'T' kezdetű szavak új listában:")
+    print(t_lista)
+    print(f"\nElemek száma: {len(t_lista)}")
+if __name__ == "__main__":
+    main()

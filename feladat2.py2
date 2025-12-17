@@ -1,0 +1,20 @@
+def main():
+    nevek = []
+    print("Kérem, adjon meg keresztneveket!")
+    print("Maximum 3 nevet adhat meg.")
+    while len(nevek) < 3:
+        nev = input(f"Kérem a(z) {len(nevek) + 1}. nevet: ").strip()
+        if nev == "":
+            print("\nA felhasználó leállította a bevitelt.")
+            break
+        nevek.append(nev)
+    if len(nevek) == 3:
+        print("\nElérte a maximum 3 nevet! Nincs lehetőség újabb adat bevitelére.")
+    print("\nA megadott nevek:")
+    if nevek:  
+        for i, nev in enumerate(nevek, 1):
+            print(f"{i}. {nev}")
+    else:
+        print("Nem adott meg egyetlen nevet sem.")
+if __name__ == "__main__":
+    main()

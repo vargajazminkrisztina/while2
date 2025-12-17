@@ -1,0 +1,17 @@
+def main():
+    lista = [12, 7, 18, 24, 9, 15, 30, 6, 21, 36, 42, 10, 3, 27, 48]  # CSERÉLD KI
+    print("3-mal osztható páros számok:")
+    print("-" * 30)
+    talalatok = []
+    for szam in lista:
+        if szam % 6 == 0:  
+            talalatok.append(szam)
+    if talalatok:
+        talalatok.sort()
+        for szam in talalatok:
+            print(szam)
+        print(f"\nÖsszesen {len(talalatok)} db")
+    else:
+        print("Nincs ilyen szám.")
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,6 @@
+def main():
+    print("3-mal osztható számok [1; 40] intervallumban:")
+    print([szam for szam in range(1, 41) if szam % 3 == 0])
+    print(f"Összesen {len([szam for szam in range(1, 41) if szam % 3 == 0])} db")
+if __name__ == "__main__":
+    main()

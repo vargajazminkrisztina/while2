@@ -1,0 +1,37 @@
+def main():
+    szavak = []
+    print("SZAVAK GYŰJTÉSE")
+    print("=" * 40)
+    print("Kérem, adjon meg szavakat!")
+    print("Csak azok a szavak kerülnek eltárolásra,")
+    print("amelyek 'a' vagy 'A' betűvel kezdődnek.")
+    print("Ha befejezte, nyomjon ENTER-t üres bevitelnél.")
+    print("=" * 40)
+    szamlalo = 1
+    while True:
+        bevitel = input(f"{szamlalo}. szó: ").strip()
+        if bevitel == "":
+            print("\nBevitel vége.")
+            break
+        if bevitel.lower().startswith('a'):
+            szavak.append(bevitel)
+            print(f"  ✓ '{bevitel}' hozzáadva a listához.")
+        else:
+            print(f"  ✗ '{bevitel}' nem 'a' vagy 'A' betűvel kezdődik, kihagyva.")
+        szamlalo += 1
+    print("\n" + "=" * 40)
+    print("ELTÁROLT SZAVAK (csak 'a' vagy 'A' kezdőbetűvel):")
+    print("=" * 40)
+    if szavak:
+        print(f"Összesen {len(szavak)} db 'a/A' betűvel kezdődő szót adott meg:")
+        for i, szo in enumerate(szavak, 1):
+            print(f"{i}. {szo}")
+    else:
+        print("Nem adott meg egyetlen 'a' vagy 'A' betűvel kezdődő szót sem.")
+    print("\n" + "=" * 40)
+    print("STATISZTIKA:")
+    print(f"- Bekérve: {szamlalo - 1} alkalom")
+    print(f"- Eltárolva: {len(szavak)} szó")
+    print(f"- Elutasítva: {(szamlalo - 1) - len(szavak)} szó")
+if __name__ == "__main__":
+    main()
